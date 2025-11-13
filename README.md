@@ -1,1 +1,1 @@
-# git-practice
+This repositry is for git practice
